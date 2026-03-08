@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+venv/
+.env
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+*.tmp
+*.log
+
+# OpenClaw
+.clawhub/
+.openclaw/
+
+# LanceDB (memory DB)
+memory/lancedb-pro/
+memory/.memory-fusion-config/
+
+# Large files
+*.pdf
+*.epub
+*.mp3
+*.mp4
+
+# Test outputs
+tmp/
+dist/
